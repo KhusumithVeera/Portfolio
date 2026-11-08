@@ -165,16 +165,16 @@ section { padding-block: var(--s-800); }
 @keyframes fade-up { to { opacity: 1; transform: none; } }
 
 .portrait-wrap { position: relative; max-width: 420px; width: 100%; justify-self: center; perspective: 900px; }
-.portrait { border: 1px solid var(--border); border-radius: 1.5rem; padding: var(--s-75); background: var(--surface);
+.portrait { border: 1px solid var(--border); border-radius: 50%; padding: var(--s-100); background: var(--surface);
   transition: transform 500ms var(--ease); transform-style: preserve-3d; }
-.portrait img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%; border-radius: 1rem; }
+.portrait img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 25%; border-radius: 50%; }
 .chip { position: absolute; display: flex; align-items: center; gap: var(--s-75); padding: var(--s-75) var(--s-100);
   background: rgba(24, 24, 24, 0.85); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
   border: 1px solid var(--border); border-radius: 0.75rem; white-space: nowrap;
   animation: float 6s var(--ease) infinite alternate; }
 .chip i { font-size: 1.25rem; line-height: 1; color: var(--accent); }
-.chip-a { left: -16px; top: 12%; }
-.chip-b { right: -8px; bottom: 14%; animation-delay: -3s; }
+.chip-a { left: -16px; top: 14%; }
+.chip-b { right: -8px; bottom: 10%; animation-delay: -3s; }
 @keyframes float { from { transform: translateY(-8px); } to { transform: translateY(8px); } }
 @media (max-width: 520px) { .chip-a { left: 8px; } .chip-b { right: 8px; } }
 
