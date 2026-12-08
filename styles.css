@@ -167,7 +167,7 @@ section { padding-block: var(--s-800); }
 .portrait-wrap { position: relative; max-width: 420px; width: 100%; justify-self: center; perspective: 900px; }
 .portrait { border: 1px solid var(--border); border-radius: 50%; padding: var(--s-100); background: var(--surface);
   transition: transform 500ms var(--ease); transform-style: preserve-3d; }
-.portrait img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 25%; border-radius: 50%; }
+.portrait img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 40%; border-radius: 50%; }
 .chip { position: absolute; display: flex; align-items: center; gap: var(--s-75); padding: var(--s-75) var(--s-100);
   background: rgba(24, 24, 24, 0.85); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
   border: 1px solid var(--border); border-radius: 0.75rem; white-space: nowrap;
